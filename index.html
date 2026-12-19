@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070305">
+  <title>Studio Beleza | Unhas e cuidado com as mãos</title>
+  <meta name="description"
+    content="Manicure, alongamento, esmaltação em gel e spa das mãos. Veja os trabalhos e agende seu horário pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="nav" id="nav">
+    <a href="#topo" class="logo"><span>M</span><small>Studio<br>Beleza</small></a>
+    <input type="checkbox" id="mn" hidden>
+    <label for="mn" class="burger" aria-label="Menu"><i></i><i></i></label>
+    <nav>
+      <a href="#topo">Início</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a
+        href="#sobre">Sobre</a><a href="#contato">Contato</a>
+      <a href="#contato" class="btn btn-sm">Agendar horário</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Cuidado &middot; Beleza &middot; Autoestima</p>
+        <h1><span class="ln"><span>Suas unhas,</span></span><span class="ln"><span>ainda mais
+              <em>incríveis.</em></span></span></h1>
+        <p class="lead">Beleza em cada detalhe, com um atendimento personalizado e resultados que você ama.</p>
+        <a href="#contato" class="btn">Agendar horário &nbsp;&rarr;</a>
+      </div>
+      <div class="hero-img"><img src="assets/mao.png" alt="Mão com unhas longas na cor vinho" data-p="-.04"></div>
+      <a class="scroll" href="#servicos"><i></i>Role para descobrir</a>
+    </section>
+
+    <section class="sec" id="servicos">
+      <div class="split">
+        <div class="rv">
+          <p class="eyebrow">Nossos serviços</p>
+          <h2>Beleza e cuidado<br>em um só <em>lugar.</em></h2>
+          <p class="sub">Serviços completos para realçar ainda mais a sua beleza.</p>
+        </div>
+        <div class="cards" id="cards"></div>
+      </div>
+    </section>
+
+    <section class="sec" id="galeria">
+      <div class="split">
+        <div class="rv">
+          <p class="eyebrow">Trabalhos</p>
+          <h2>Resultados<br>que falam por <em>si.</em></h2>
+          <p class="sub">Inspiração para você se apaixonar ainda mais.</p>
+          <div class="ctrl"><button id="prev" aria-label="Anterior">&larr;</button><button id="next"
+              aria-label="Próximo">&rarr;</button></div>
+        </div>
+        <div class="carousel" id="carousel" tabindex="0" aria-label="Galeria de trabalhos">
+          <figure><img src="assets/nude.png" alt="Unhas em tom nude" loading="lazy"></figure>
+          <figure><img src="assets/vinho.png" alt="Unhas na cor vinho" loading="lazy"></figure>
+          <figure><img src="assets/frech.png" alt="Francesinha clássica" loading="lazy"></figure>
+          <figure><img src="assets/mao.png" alt="Unhas amendoadas vinho" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec about" id="sobre">
+      <img class="deco d2" src="assets/frascos.png" alt="" data-p=".06">
+      <div class="about-text rv">
+        <p class="eyebrow">Sobre</p>
+        <h2>Um espaço feito para você se sentir <em>bem.</em></h2>
+        <p>Aqui cada atendimento é feito com calma, hora marcada e atenção a cada detalhe. Você conversa sobre o
+          formato, a cor e o acabamento que combinam com o seu dia a dia, e sai com unhas bonitas, resistentes e do seu
+          jeito.</p>
+        <p>Trabalhamos com produtos de qualidade e materiais bem higienizados, porque cuidar das unhas também é cuidar
+          de você.</p>
+      </div>
+    </section>
+
+    <section class="sec why">
+      <img class="heart" src="assets/coracao.png" alt="" data-p=".05">
+      <div class="rv">
+        <p class="eyebrow">Por que escolher?</p>
+        <h2>Mais que unhas,<br>um cuidado <em>especial.</em></h2>
+        <ul class="checks">
+          <li>Atendimento personalizado</li>
+          <li>Produtos de alta qualidade</li>
+          <li>Ambiente limpo e acolhedor</li>
+          <li>Sua satisfação em primeiro lugar</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="contato">
+      <div class="split form-wrap">
+        <div class="rv">
+          <p class="eyebrow">Agendamento</p>
+          <h2>Agende agora e sinta a <em>diferença!</em></h2>
+          <p class="sub">Só o nome é obrigatório. Seu pedido chega direto no WhatsApp e respondemos para combinar o
+            horário.</p>
+        </div>
+        <form id="form" novalidate class="rv">
+          <label class="field">Seu nome<input type="text" id="nome" autocomplete="name"
+              placeholder="Como posso te chamar?"><small class="err">Digite seu nome para continuar.</small></label>
+          <fieldset>
+            <legend>Serviço <em>(opcional, marque quantos quiser)</em></legend>
+            <div class="chips" id="chips"></div>
+          </fieldset>
+          <label class="field">Mensagem <em>(opcional)</em><textarea id="msg" rows="3"
+              placeholder="Dia e horário de preferência, cor ou modelo que você quer."></textarea></label>
+          <button class="btn btn-lg" type="submit" id="send">Agendar pelo WhatsApp &nbsp;&rarr;</button>
+          <p class="ok" id="ok" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="#topo" class="logo"><span>M</span><small>Studio<br>Beleza</small></a>
+    <p>Siga nossas redes &nbsp;<a id="ftIg" href="#" target="_blank" rel="noopener">Instagram</a> &nbsp;|&nbsp; <a
+        id="ftWa" href="#" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p class="serif">Beleza que dura. Confiança que fica.</p>
+  </footer>
+
+  <div class="float">
+    <a id="fbIg" href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.2" cy="6.8" r="1" class="fill" />
+      </svg></a>
+    <a id="fbWa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24">
+        <path d="M3.5 20.5l1.3-4.6A8.5 8.5 0 1 1 8 19.2z" />
+        <path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z" class="fill" />
+      </svg></a>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
